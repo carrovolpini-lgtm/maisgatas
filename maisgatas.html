@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="content-language" content="pt-BR">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO ESSENCIAL -->
+  <title>MaisGatas — Acompanhantes • Encontre Modelos por Cidade e Estado</title>
+  <meta name="description" content="MaisGatas — Site de acompanhantes, modelos e garotas de programa. Encontre perfis e serviços por cidade e estado em todo o Brasil.">
+  <meta name="keywords" content="acompanhantes, garotas de programa, modelos, acompanhantes SP, acompanhantes RJ, acompanhantes Brasil, acompanhantes por cidade">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="MaisGatas">
+  <meta name="theme-color" content="#c40000">
+  <link rel="alternate" href="https://www.maisgatas.com/" hreflang="pt-br">
+
+  <!-- PRELOAD PARA VELOCIDADE -->
+  <link rel="preload" as="video" href="logo.mp4" type="video/mp4">
+  <link rel="preload" as="video" href="logo7.mp4" type="video/mp4">
+
+  <!-- EVITA CONTEÚDO DUPLICADO -->
+  <link rel="canonical" href="https://www.maisgatas.com/">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="MaisGatas — Acompanhantes em todo o Brasil">
+  <meta property="og:description" content="Encontre acompanhantes por cidade e estado. Perfis completos e serviços.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:image:alt" content="Logo do site MaisGatas">
+  <meta property="og:url" content="https://www.maisgatas.com/">
+
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MaisGatas — Acompanhantes em todo o Brasil">
+  <meta name="twitter:description" content="Modelos e acompanhantes. Pesquise por cidade.">
+  <meta name="twitter:image" content="logo.png">
+  <meta name="twitter:image:alt" content="Logo do site MaisGatas">
+
+  <!-- GOOGLE SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "MaisGatas",
+    "url": "https://www.maisgatas.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.maisgatas.com/?cidade={search_term}",
+      "query-input": "required name=search_term"
+    }
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#2b2b2b;
+      --header-bg:#c40000;
+      --btn-bg:#6a00ff;
+      --btn-hover:#7d24ff;
+      --btn-shadow:0 4px 6px rgba(0,0,0,0.5);
+      --maxw:1200px;
+    }
+
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Arial,Helvetica,sans-serif;
+      background:var(--bg);
+      color:#fff;
+    }
+
+    header{
+      background:var(--header-bg);
+      padding:20px 12px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      position:relative;
+    }
+
+    .logo-video{
+      height:300px;
+      width:auto;
+      display:block;
+      margin-bottom:12px;
+    }
+
+    .logo6{
+      position:absolute;
+      right:15px;
+      top:15px;
+      height:300px;
+      width:auto;
+      cursor:pointer;
+      border-radius:10px;
+    }
+
+    #searchBar{
+      padding:10px 12px;
+      width:100%;
+      max-width:400px;
+      border-radius:8px;
+      border:none;
+      font-size:16px;
+      margin-top:15px;
+    }
+
+    main{
+      max-width:var(--maxw);
+      margin:20px auto;
+      padding:20px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:16px;
+      justify-content:center;
+    }
+
+    .estado-btn{
+      background:var(--btn-bg);
+      border:none;
+      border-radius:12px;
+      padding:12px 24px;
+      font-size:16px;
+      font-weight:bold;
+      color:#fff;
+      cursor:pointer;
+      box-shadow: var(--btn-shadow);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .estado-btn:hover{
+      background:var(--btn-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 10px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+
+  <!-- LOGO PRINCIPAL -->
+  <video autoplay loop muted playsinline
+         aria-label="Logo animada do site MaisGatas"
+         disablepictureinpicture
+         controlslist="nodownload nofullscreen noremoteplayback"
+         class="logo-video">
+    <source src="logo.mp4" type="video/mp4">
+  </video>
+
+  <!-- LOGO DIREITA -->
+  <a href="virtual/virtual.html">
+    <video autoplay loop muted playsinline
+           aria-label="Acesso ao painel virtual MaisGatas"
+           disablepictureinpicture
+           controlslist="nodownload nofullscreen noremoteplayback"
+           class="logo6">
+      <source src="logo7.mp4" type="video/mp4">
+    </video>
+  </a>
+
+  <!-- BARRA DE PESQUISA -->
+  <input type="text" id="searchBar" placeholder="Digite o nome da cidade e pressione Enter">
+
+</header>
+
+<main>
+
+  <a href="estados/acre/cidades-acre.html"><button class="estado-btn">Acre</button></a>
+  <a href="estados/alagoas/cidades-alagoas.html"><button class="estado-btn">Alagoas</button></a>
+  <a href="estados/amapa/cidades-amapa.html"><button class="estado-btn">Amapá</button></a>
+  <a href="estados/amazonas/cidades-amazonas.html"><button class="estado-btn">Amazonas</button></a>
+  <a href="estados/bahia/cidades-bahia.html"><button class="estado-btn">Bahia</button></a>
+  <a href="estados/ceara/cidades-ceara.html"><button class="estado-btn">Ceará</button></a>
+  <a href="estados/distrito-federal/cidades-distrito-federal.html"><button class="estado-btn">Distrito Federal</button></a>
+  <a href="estados/espirito-santo/cidades-espirito-santo.html"><button class="estado-btn">Espírito Santo</button></a>
+  <a href="estados/goias/cidades-goias.html"><button class="estado-btn">Goiás</button></a>
+  <a href="estados/maranhao/cidades-maranhao.html"><button class="estado-btn">Maranhão</button></a>
+  <a href="estados/mato-grosso/cidades-mato-grosso.html"><button class="estado-btn">Mato Grosso</button></a>
+  <a href="estados/mato-grosso-do-sul/cidades-mato-grosso-do-sul.html"><button class="estado-btn">Mato Grosso do Sul</button></a>
+  <a href="estados/minas-gerais/cidades-minas-gerais.html"><button class="estado-btn">Minas Gerais</button></a>
+  <a href="estados/para/cidades-para.html"><button class="estado-btn">Pará</button></a>
+  <a href="estados/paraiba/cidades-paraiba.html"><button class="estado-btn">Paraíba</button></a>
+  <a href="estados/parana/cidades-parana.html"><button class="estado-btn">Paraná</button></a>
+  <a href="estados/pernambuco/cidades-pernambuco.html"><button class="estado-btn">Pernambuco</button></a>
+  <a href="estados/piaui/cidades-piaui.html"><button class="estado-btn">Piauí</button></a>
+  <a href="estados/rio-de-janeiro/cidades-rio-de-janeiro.html"><button class="estado-btn">Rio de Janeiro</button></a>
+  <a href="estados/rio-grande-do-norte/cidades-rio-de-janeiro.html"><button class="estado-btn">Rio Grande do Norte</button></a>
+  <a href="estados/rio-grande-do-sul/cidades-rio-grande-do-sul.html"><button class="estado-btn">Rio Grande do Sul</button></a>
+  <a href="estados/rondonia/cidades-rondonia.html"><button class="estado-btn">Rondônia</button></a>
+  <a href="estados/roraima/cidades-roraima.html"><button class="estado-btn">Roraima</button></a>
+  <a href="estados/santa-catarina/cidades-santa-catarina.html"><button class="estado-btn">Santa Catarina</button></a>
+  <a href="estados/sao-paulo/cidades-sao-paulo.html"><button class="estado-btn">São Paulo</button></a>
+  <a href="estados/sergipe/cidades-sergipe.html"><button class="estado-btn">Sergipe</button></a>
+  <a href="estados/tocantins/cidades-tocantins.html"><button class="estado-btn">Tocantins</button></a>
+
+</main>
+
+<script>
+const cidades = [
+  { nome: "sao jose do rio preto", caminho: "estados/sao-paulo/sjriopreto/sjriopreto.html" },
+  { nome: "rio preto", caminho: "estados/sao-paulo/sjriopreto/sjriopreto.html" },
+  { nome: "sjriopreto", caminho: "estados/sao-paulo/sjriopreto/sjriopreto.html" },
+
+  { nome: "sao paulo", caminho: "estados/sao-paulo/saopaulo/saopaulo.html" },
+  { nome: "sao", caminho: "estados/sao-paulo/saopaulo/saopaulo.html" },
+
+  { nome: "mirassol", caminho: "estados/sao-paulo/mirassol/mirassol.html" },
+  { nome: "mira", caminho: "estados/sao-paulo/mirassol/mirassol.html" },
+
+  { nome: "aracaju", caminho: "estados/sergipe/aracaju/aracaju.html" },
+  { nome: "ara", caminho: "estados/sergipe/aracaju/aracaju.html" }
+];
+
+function normalize(str){
+  return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+document.getElementById("searchBar").addEventListener("keydown", function(e){
+  if(e.key === "Enter"){
+    const termo = normalize(this.value.trim());
+    const resultado = cidades.find(c => normalize(c.nome).includes(termo));
+
+    if(resultado){
+      window.location.href = resultado.caminho;
+    } else {
+      alert("Cidade não encontrada!");
+    }
+  }
+});
+</script>
+
+</body>
+</html>
